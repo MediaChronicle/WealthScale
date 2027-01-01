@@ -21,7 +21,7 @@ Read README.md and the review remediation plan for product/data semantics.
 
 ## Development
 
-Use Node 24 and pnpm 12.4.2, pinned in the repository. `pnpm dev`, `pnpm preflight`, `pnpm build:analyze`, `pnpm brand:build`. Preflight runs typecheck, ESLint, Prettier, Vitest and the production build. Preserve frozen-lockfile reproducibility and verify peers after dependency changes.
+Use Node 24 and pnpm 12.10.1, pinned in the repository. `pnpm dev`, `pnpm preflight`, `pnpm build:analyze`, `pnpm brand:build`. Preflight runs typecheck, ESLint, Prettier, Vitest and the production build. Preserve frozen-lockfile reproducibility and verify peers after dependency changes.
 
 ## Code conventions
 
