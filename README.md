@@ -18,9 +18,15 @@ An interactive experiment in perspective: start with a familiar amount, build a 
   <a href="https://github.com/MediaChronicle/WealthScale">View the source</a>
 </p>
 
+## Try it in your browser
+
+[Open the WealthScale demo](https://wealthscale.nabobery.dev/). Peel a layer off a billion-dollar cube and count how many parks it would pay for.
+
+This small demo uses invented project costs. The full exhibition is linked above.
+
 ## Run locally
 
-Use Node 24 (see `.node-version`) and pnpm 12.4.2 (pinned in `packageManager`).
+Use Node 24 (see `.node-version`) and pnpm 12.10.1 (pinned in `packageManager`).
 
 ```sh
 pnpm install --frozen-lockfile

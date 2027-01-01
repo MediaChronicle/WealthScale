@@ -1,6 +1,6 @@
 # Contributing
 
-Use Node 24 and pnpm 12.4.2, as pinned in this repository.
+Use Node 24 and pnpm 12.10.1, as pinned in this repository.
 
 ```sh
 pnpm install --frozen-lockfile
